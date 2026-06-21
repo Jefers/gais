@@ -1,0 +1,21 @@
+{
+  "name": "gais",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Gordon AI Services — local-first mobile PWA dashboard (GitHub Pages-ready)",
+  "scripts": {
+    "gen:icons": "node scripts/gen-icons.mjs",
+    "gen:seed": "node scripts/gen-seed.mjs",
+    "prebuild": "node scripts/gen-icons.mjs && node scripts/gen-seed.mjs",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.2",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  }
+}
